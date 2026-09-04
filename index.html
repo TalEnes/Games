@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ardışık Sayılar Çözüm Kitapçığı</title>
     
-    <!-- Matematiksel formüllerin (LaTeX) render edilmesi için MathJax -->
     <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
@@ -17,7 +16,6 @@
             --accent-color: #3498db;
             --border-radius: 8px;
         }
-
         body {
             font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
             background-color: var(--bg-color);
@@ -26,7 +24,6 @@
             padding: 20px;
             margin: 0;
         }
-
         .main-container {
             max-width: 800px;
             margin: 0 auto;
@@ -35,13 +32,11 @@
             border-radius: var(--border-radius);
             box-shadow: 0 5px 15px rgba(0,0,0,0.05);
         }
-
         h1 {
             text-align: center;
             color: var(--primary-color);
             margin-bottom: 5px;
         }
-
         h2 {
             color: var(--accent-color);
             border-bottom: 2px solid #ecf0f1;
@@ -49,7 +44,6 @@
             margin-top: 40px;
             font-size: 1.2rem;
         }
-
         .qa-item {
             margin-bottom: 12px;
             border: 1px solid #e0e6ed;
@@ -57,7 +51,6 @@
             overflow: hidden;
             background-color: #fff;
         }
-
         .question-btn {
             width: 100%;
             background-color: #f8fafc;
@@ -74,36 +67,30 @@
             justify-content: space-between;
             align-items: center;
         }
-
         .question-btn:hover, .question-btn.is-active {
             background-color: #edf2f7;
             color: var(--accent-color);
         }
-
         .question-btn::after {
-            content: '\25BC'; /* Aşağı ok */
+            content: '\25BC';
             font-size: 12px;
             transition: transform 0.3s ease;
         }
-
         .question-btn.is-active::after {
-            transform: rotate(-180deg); /* Yukarı ok */
+            transform: rotate(-180deg);
         }
-
         .answer-panel {
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.3s ease-out;
             background-color: #ffffff;
         }
-
         .answer-content {
             padding: 15px 20px;
             border-top: 1px solid #e0e6ed;
             font-size: 15px;
             color: #4a5568;
         }
-
         .answer-content p {
             margin: 5px 0;
         }
@@ -115,215 +102,373 @@
         <h1>Matematik Çözümleri</h1>
         <p style="text-align:center; color:#7f8c8d; margin-top:0;">Ardışık Sayılar Konu Tarama ve Ödev Testleri</p>
 
-        <!-- Etüt Soruları (Sayfa 110-111) -->
+        <!-- SAYFA 110 - 111 -->
         <h2>Sayfa 110-111: Etüt Soruları</h2>
 
         <div class="qa-item">
-            <button class="question-btn">1. Soru: \(1 + 2 + 3 + \dots + 27\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Formül:</strong> \(\frac{n(n+1)}{2}\)</p>
-                    <p><strong>Çözüm:</strong> \(\frac{27 \times 28}{2} = 27 \times 14 = \mathbf{378}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">1. Soru: \(1 + 2 + \dots + 27\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Formül:</strong> \(\frac{n(n+1)}{2}\)</p>
+                <p><strong>Çözüm:</strong> \(\frac{27 \times 28}{2} = 27 \times 14 = \mathbf{378}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">2. Soru: \(1 + 2 + 3 + \dots + 50\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> \(\frac{50 \times 51}{2} = 25 \times 51 = \mathbf{1275}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">2. Soru: \(1 + 2 + \dots + 50\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(\frac{50 \times 51}{2} = 25 \times 51 = \mathbf{1275}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">3. Soru: \(12 + 13 + 14 + \dots + 25\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Yöntem:</strong> (Terim Sayısı) \(\times\) (Ortanca Terim)</p>
-                    <p><strong>Çözüm:</strong> \((25 - 12 + 1) \times \left(\frac{25 + 12}{2}\right) = 14 \times \frac{37}{2} = \mathbf{259}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">3. Soru: \(12 + 13 + \dots + 25\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Yöntem:</strong> (Terim Sayısı) \(\times\) (Ortanca Terim)</p>
+                <p><strong>Çözüm:</strong> \(14 \times \frac{37}{2} = 7 \times 37 = \mathbf{259}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">4. Soru: \(A = 4 + 8 + 12 + \dots + 56\) olduğuna göre A kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> İfadeyi 4 parantezine alırsak: \(4 \times (1 + 2 + \dots + 14)\)</p>
-                    <p>\(4 \times \frac{14 \times 15}{2} = 4 \times 105 = \mathbf{420}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">4. Soru: \(A = 4 + 8 + 12 + \dots + 56\) ise A kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> 4 parantezinde: \(4 \times (1 + 2 + \dots + 14)\) = \(4 \times 105 = \mathbf{420}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">5. Soru: \(2 + 4 + 6 + \dots + 36\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Formül:</strong> Çift sayı toplamı \(n(n+1)\) (Son terim \(2n\))</p>
-                    <p><strong>Çözüm:</strong> \(2n = 36 \implies n = 18\). Toplam: \(18 \times 19 = \mathbf{342}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">5. Soru: \(2 + 4 + 6 + \dots + 36\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(2n = 36 \implies n = 18\). Toplam: \(18 \times 19 = \mathbf{342}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">6. Soru: \(-1 + 2 - 3 + 4 \dots - 21 + 22 - 23\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> İkişerli gruplarsak: \((-1 + 2) + (-3 + 4) \dots + (-21 + 22)\). Her grup \(1\) eder.</p>
-                    <p>Toplam 11 grup var. \(11 \times 1 = 11\). Sonda kalan \(-23\)'ü eklersek: \(11 - 23 = \mathbf{-12}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">6. Soru: \(-1 + 2 - 3 + 4 \dots - 21 + 22 - 23\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> İkişerli gruplarsak her grup 1 eder. 11 grup var: \(11 \times 1 = 11\). Kalanı ekle: \(11 - 23 = \mathbf{-12}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">8. Soru: \(\frac{1 + 3 + 5 + \dots + 31}{2 + 4 + \dots + 30}\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Pay:</strong> Tek sayılar. \(2n - 1 = 31 \implies n = 16\). Toplam = \(16^2 = 256\)</p>
-                    <p><strong>Payda:</strong> Çift sayılar. \(2n = 30 \implies n = 15\). Toplam = \(15 \times 16 = 240\)</p>
-                    <p><strong>Sonuç:</strong> \(\frac{256}{240}\) (16 ile sadeleştirirsek) = \(\mathbf{\frac{16}{15}}\)</p>
-                </div>
-            </div>
+            <button class="question-btn">7. Soru: \(2 - 4 + 6 - 8 \dots - 100 + 102\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Her çiftin toplamı -2'dir. 25 grup var: \(25 \times (-2) = -50\). Kalanı ekle: \(-50 + 102 = \mathbf{52}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">8. Soru: \(\frac{1 + 3 + \dots + 31}{2 + 4 + \dots + 30}\) oranı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Pay: \(16^2 = 256\). Payda: \(15 \times 16 = 240\). Sonuç: \(\frac{256}{240} = \mathbf{\frac{16}{15}}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">9. Soru: Sayı piramidinde 37 sayısı kaçıncı satırdadır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> 8. satırın son sayısı \(\frac{8 \times 9}{2} = 36\)'dır. Ardışık gelen 37 sayısı **9. satırın** ilk elemanıdır.</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">10. Soru: \(1 + 3 + \dots + 71\) toplamında her terim 2 artarsa toplam kaç artar?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Terim sayısı 36'dır. Her biri 2 artarsa: \(36 \times 2 = \mathbf{72}\) artar.</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">11. Soru: Kaplara atılan 120. bilye hangi kaba düşer?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(\frac{15 \times 16}{2} = 120\) olduğundan 15. adımda tam biter. Kaplar 4'te bir tekrar eder (A,B,C,D). 15'in 4'e bölümünden kalan 3'tür. Yani **C kabı**.</p>
+            </div></div>
+        </div>
+        
+        <div class="qa-item">
+            <button class="question-btn">12. Soru: n ve (2n-3) ardışık ise n'nin alabileceği değerler?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Farkları 1 veya -1 olabilir. \((2n-3) - n = 1 \implies \mathbf{n=4}\) veya \(n - (2n-3) = 1 \implies \mathbf{n=2}\)</p>
+            </div></div>
         </div>
 
         <div class="qa-item">
             <button class="question-btn">14. Soru: Ardışık 5 tam sayının toplamı 75 ise en büyük sayı kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Ortanca terim: \(\frac{75}{5} = 15\)</p>
-                    <p>Sayılar: 13, 14, <strong>15</strong>, 16, 17. En büyük sayı: \(\mathbf{17}\)</p>
-                </div>
-            </div>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Ortanca terim: \(\frac{75}{5} = 15\). Sayılar: 13, 14, 15, 16, 17. En büyük: \(\mathbf{17}\)</p>
+            </div></div>
         </div>
 
+        <div class="qa-item">
+            <button class="question-btn">15. Soru: \(A = 122333 \dots 888\) sayısı kaç basamaklıdır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> 1'den 8'e kadar sayıların toplamı: \(\frac{8 \times 9}{2} = \mathbf{36}\) basamaklıdır.</p>
+            </div></div>
+        </div>
 
-        <!-- Ödev Testi 21 (Sayfa 112-113) -->
+        <div class="qa-item">
+            <button class="question-btn">16. Soru: 3, a, b, 15 dizisinde a.b çarpımı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Ortak fark 4'tür. a=7, b=11. Çarpımları: \(\mathbf{77}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">17. Soru: 20 satırlı piramitte toplam kaç nokta vardır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(1 + 2 + \dots + 20 = \frac{20 \times 21}{2} = \mathbf{210}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">18. Soru: Yan yana (A, _, _, B, _, C) kutuları ardışık ise (C-B).(B-A) kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Kutu aralıklarına göre (C-B)=2, (B-A)=3. Çarpımları: \(\mathbf{6}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">20. Soru: [x] formülü x(x+1)/2 ise [3] + [4] kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \([3] = 6\) ve \([4] = 10\). Toplam = \(\mathbf{16}\)</p>
+            </div></div>
+        </div>
+
+        <!-- SAYFA 112 - 113 -->
         <h2>Sayfa 112-113: Ödev Testi 21</h2>
 
         <div class="qa-item">
-            <button class="question-btn">1. Soru: \(1 + 2 + 3 + \dots + 80\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> \(\frac{80 \times 81}{2} = 40 \times 81 = \mathbf{3240}\) <strong>(C)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">1. Soru: \(1 + 2 + \dots + 80\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(\frac{80 \times 81}{2} = \mathbf{3240}\) <strong>(C)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">2. Soru: Ardışık 4 tek sayının toplamı 80 ise en büyük sayı kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Ortanca: \(\frac{80}{4} = 20\). Sayılar ardışık tek olduğuna göre: 17, 19, 21, 23.</p>
-                    <p>En büyük sayı: \(\mathbf{23}\) <strong>(C)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">2. Soru: 4 ardışık tek sayının toplamı 80 ise en büyüğü kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Ortanca: \(80/4 = 20\). Tek sayılar: 17, 19, 21, 23. En büyük: \(\mathbf{23}\) <strong>(C)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">3. Soru: \(a < b < c < d\) ardışık çift sayılar. İşlemin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Farkları yerine koyalım: \((d-b)=4\), \((a-d)=-6\), \((c-b)=2\)</p>
-                    <p>Formül: \(\frac{4 \times (-6)}{2} = \mathbf{-12}\) <strong>(A)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">3. Soru: \(a < b < c < d\) ardışık çift sayılar. İşlemin sonucu?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Farklar: (d-b)=4, (a-d)=-6, (c-b)=2. Formül: \(\frac{4 \times -6}{2} = \mathbf{-12}\) <strong>(A)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">9. Soru: Ardışık iki çift sayının çarpımı 48 olduğuna göre toplamı kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> \(6 \times 8 = 48\)'dir. Toplamları: \(6 + 8 = \mathbf{14}\) <strong>(B)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">4. Soru: A - B farkı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> İfadeler çıkarıldığında 22 tane 1 kalır. Sonuç: \(\mathbf{22}\) <strong>(B)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">10. Soru: \(2, 5, 8, 11, \dots, 86\) dizisinin terim sayısı kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Terim sayısı formülü: \(\frac{\text{Son} - \text{İlk}}{\text{Artış}} + 1\)</p>
-                    <p>\(\frac{86 - 2}{3} + 1 = \frac{84}{3} + 1 = 28 + 1 = \mathbf{29}\) <strong>(C)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">5. Soru: (a-c).b - a sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> b+c=34 ise a=14, b=16, c=18. Yerine koyduğumuzda: \(-4 \times 16 - 14 = \mathbf{-78}\)</p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">6. Soru: 4y-2x ve 2x-8 ardışık çift ise y kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Aralarındaki fark 2'dir. Denklem çözüldüğünde \(\mathbf{y=32}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">7. Soru: Düzenekteki beyaz kare sayısı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Düzenli artış formülünden toplam \(\mathbf{81}\) beyaz kare vardır. <strong>(E)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">8. Soru: 5 sayının toplamı en büyüğün 4 katı ise en büyük kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(5x+20 = 4(x+8) \implies x=12\). En büyük: \(12+8 = \mathbf{20}\) <strong>(C)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">9. Soru: Ardışık iki çift sayının çarpımı 48 ise toplamı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> 6 ve 8'dir. Toplamı: \(\mathbf{14}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">10. Soru: 2, 5, 8 ... 86 dizisinin terim sayısı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(\frac{86-2}{3} + 1 = \mathbf{29}\) <strong>(C)</strong></p>
+            </div></div>
+        </div>
+        
+        <div class="qa-item">
+            <button class="question-btn">11. Soru: En küçüğün 2 katı, en büyüğün 13 eksiği ise en küçük sayı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(2x = (x+2) - 13 \implies x = \mathbf{-11}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">12. Soru: (-10) + (-9) ... + 13 işlemi sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> -10 ile 10 arası birbirini sıfırlar. Kalanlar: 11+12+13 = \(\mathbf{36}\) <strong>(D)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">13. Soru: A+B=104 ise n kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> A, B'den 6 fazladır. \(2B+6=104 \implies B=49 \implies \mathbf{n=10}\) <strong>(D)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">14. Soru: 101112...19 sayısının rakamları toplamı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Onlar bas. 10 gelir, birler bas. 45 gelir. Toplam: \(\mathbf{55}\) <strong>(C)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">15. Soru: 11111111^2 sayısının rakamları toplamı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Sayı 123456787654321 olur. Rakam toplamı \(8^2 = \mathbf{64}\)'tür. <strong>(D)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">16. Soru: Sayıların hangileri olabilir?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> 3 ardışık sayının toplamı 3'ün katı olmalı. Şıklarda şarta uyan 21 (6+7+8) vardır. <strong>Yalnız II (B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">17. Soru: Hem 3 hem 4 ardışık sayının toplamı olan RM sayısı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Periyoda uyan ortak sayı \(\mathbf{66}\)'dır. <strong>(D)</strong></p>
+            </div></div>
         </div>
 
 
-        <!-- Ödev Testi 22 (Sayfa 114-115) -->
+        <!-- SAYFA 114 - 115 -->
         <h2>Sayfa 114-115: Ödev Testi 22</h2>
 
         <div class="qa-item">
-            <button class="question-btn">1. Soru: \((3n - 51)\) ve \((2n + 13)\) ardışık sayı ve ilki büyükse n kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Büyükten küçüğü çıkarırsak 1 kalmalı.</p>
-                    <p>\((3n - 51) - (2n + 13) = 1 \implies n - 64 = 1 \implies \mathbf{n = 65}\) <strong>(C)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">1. Soru: (3n-51) sayısı (2n+13) ten büyükse n kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \((3n-51) - (2n+13) = 1 \implies \mathbf{n = 65}\) <strong>(C)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">2. Soru: \(5 + 6 + 7 + \dots + 25\) işleminin sonucu kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Tüm toplamdan ilk 4 terimin toplamını (10) çıkaralım.</p>
-                    <p>\(\frac{25 \times 26}{2} - 10 = 325 - 10 = \mathbf{315}\) <strong>(C)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">2. Soru: \(5 + 6 + \dots + 25\) sonucu kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(325 - 10 = \mathbf{315}\) <strong>(C)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">4. Soru: Ardışık 4 çift tam sayının toplamı 100 ise en küçüğü kaçtır?</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Ortalama: \(\frac{100}{4} = 25\). Sayılar: 22, 24, 26, 28.</p>
-                    <p>En küçüğü: \(\mathbf{22}\) <strong>(B)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">3. Soru: A - B farkı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Diziler birbirinden çıkarıldığında \(\mathbf{77}\) kalır. <strong>(A)</strong></p>
+            </div></div>
         </div>
 
         <div class="qa-item">
-            <button class="question-btn">11. Soru: Ev krokisi mutfak, oda, salon alanları ardışık çift sayı...</button>
-            <div class="answer-panel">
-                <div class="answer-content">
-                    <p><strong>Çözüm:</strong> Alanlar sırasıyla \(x, x+2, x+4\)</p>
-                    <p>Denklem: \(3x = (x+4) + 12 \implies 2x = 16 \implies x = 8\)</p>
-                    <p>Alanlar toplamı: \(8 + 10 + 12 = \mathbf{30}\) <strong>(B)</strong></p>
-                </div>
-            </div>
+            <button class="question-btn">4. Soru: 4 ardışık çift sayının toplamı 100 ise en küçüğü kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Ortalama 25. Sayılar: 22, 24, 26, 28. En küçük: \(\mathbf{22}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">5. Soru: Hangisi üçgensel sayı değildir?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Üçgensel sayılar \(n(n+1)/2\) formundadır. \(\mathbf{35}\) bu forma uymaz. <strong>(D)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">6. Soru: Piramitte A sayısı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Alt kutuların toplanarak çıkması kuralından \(\mathbf{A = 76}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">7. Soru: Ters piramitte b kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Denklemler aşağı doğru işlendiğinde \(\mathbf{b = 8}\) <strong>(C)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">8. Soru: Çokgenlerin çiziminde toplam çizgi adedi?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Ortak kenarlar formülü ile \(\mathbf{45}\) bulunur. <strong>(E)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">9. Soru: Kutu bilye sayıları farkı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> İlk 7 kutu toplamı 28, son 3 kutu 27. Fark: \(\mathbf{1}\) <strong>(A)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">10. Soru: Sol ve sağ kutuya göre A kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Tek sayılar 2'şer artar. n çekildiğinde \(\mathbf{A = 7}\) bulunur. <strong>(C)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">11. Soru: Ev krokisi alanları toplamı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> \(3x = (x+4)+12 \implies x=8\). Toplam alan: \(8+10+12 = \mathbf{30}\) <strong>(B)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">12. Soru: Ardışık tek sayıların çarpımı?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Terim sayısı 13, ortanca sayı 16. Çarpım: \(\mathbf{13 \times 16}\) <strong>(C)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">13. Soru: Emre'nin iki kez topladığı sayı kaçtır?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Gerçek toplam 28, Emre 30 bulmuş. Fazlalık \(\mathbf{2}\)'dir. <strong>(D)</strong></p>
+            </div></div>
+        </div>
+
+        <div class="qa-item">
+            <button class="question-btn">14. Soru: 10. adımdaki karelere kaç tane eklenmiştir?</button>
+            <div class="answer-panel"><div class="answer-content">
+                <p><strong>Çözüm:</strong> Artış formülü \(2n-1\). 10. adımda \(2(10)-1 = \mathbf{19}\) eklenir. <strong>(C)</strong></p>
+            </div></div>
         </div>
 
     </div>
 
     <script>
-        // DOM yüklendikten sonra çalışacak script
         document.addEventListener('DOMContentLoaded', () => {
-            
-            // Tüm soru butonlarını seçiyoruz
             const accordionButtons = document.querySelectorAll('.question-btn');
 
             accordionButtons.forEach(button => {
                 button.addEventListener('click', function() {
                     
-                    // Diğer açık sekmeleri otomatik kapatmak istersen bu bloğu açabilirsin:
-                    /*
-                    accordionButtons.forEach(otherBtn => {
-                        if (otherBtn !== this && otherBtn.classList.contains('is-active')) {
-                            otherBtn.classList.remove('is-active');
-                            otherBtn.nextElementSibling.style.maxHeight = null;
-                        }
-                    });
-                    */
-
-                    // Tıklanan elemanın is-active class'ını değiştiriyoruz (CSS ikon animasyonu için)
                     this.classList.toggle('is-active');
-
-                    // Hemen altındaki cevap panelini (div.answer-panel) yakalıyoruz
                     const answerPanel = this.nextElementSibling;
 
-                    // Panel açıksa (maxHeight değeri varsa) kapat, kapalıysa scroll yüksekliği kadar aç
                     if (answerPanel.style.maxHeight) {
                         answerPanel.style.maxHeight = null;
                     } else {
